@@ -11,3 +11,10 @@
 * `git branch -D <branchName>`                                  #remove local branch
 * `git push origin --delete <branchName>`                       #remove remote branch
 * `git push origin :<branchName> `                              #remove remote branch
+* `git stash`                                                   #Команда позволяет сохранять локальные незакоммиченные изменения, сбрасывая при этом состояние рабочей копии до HEAD’а.
+* `git stash list`                                              #посмотреть, что у вас есть припрятанного
+* `git stash apply`                                             # применить последнюю спрятанную работу
+* `git stash apply --index`                                     #  команда попытается применить изменения в индексе
+* `git stash apply stash@{2}`                                   # применить конкретную спрятанную работу
+* `git stash drop`                                              # удалить спрятанное
+* `git stash pop`                                               # применить спрятанные изменения и сразу же удалить их из стека
