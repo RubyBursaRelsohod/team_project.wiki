@@ -1,13 +1,13 @@
 ### Вебинары
-[Вебинар Rspec_git](https://www.youtube.com/watch?v=F4Ttw-dXQII)
+1. [Вебинар Rspec_git](https://www.youtube.com/watch?v=F4Ttw-dXQII)
 
-[Вебинар Start_Rails](https://www.youtube.com/watch?v=qq7jJ1QxDVY)
+1. [Вебинар Start_Rails](https://www.youtube.com/watch?v=qq7jJ1QxDVY)
 
-[RubyBursa Практическое занятие 27/07/2015](https://www.youtube.com/watch?v=NSOyTwGOS54)
+1. [RubyBursa Практическое занятие 27/07/2015](https://www.youtube.com/watch?v=NSOyTwGOS54)
 
-[Вебинар RubyBursa04_migrations](https://www.youtube.com/watch?v=IhuvNk-ozoo)
+1. [Вебинар RubyBursa04_migrations](https://www.youtube.com/watch?v=IhuvNk-ozoo)
 
-[RubyBursa Практическое занятие 03/08/2015](https://www.youtube.com/watch?v=TbnqeXd0pDE)
+1. [RubyBursa Практическое занятие 03/08/2015](https://www.youtube.com/watch?v=TbnqeXd0pDE)
 
 ***
 ### Гугл Доки
