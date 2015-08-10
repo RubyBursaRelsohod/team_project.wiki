@@ -11,6 +11,8 @@
 
 1. [Вебинар CRUD_ActiveRecord](https://www.youtube.com/watch?v=cmcwXMQnAAA)
 
+1. [RubyBursa Практическое занятие 10/08/2015](https://www.youtube.com/watch?v=GHGgy_FYF8g)
+
 ***
 ### Гугл Доки
 [RubyBursa Команды](https://docs.google.com/spreadsheets/d/1RRWUnghrBTypKeRAW6Xk3z-kGBpJuQHymR6tfHcl1lY/edit#gid=0)
