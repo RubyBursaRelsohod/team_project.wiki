@@ -13,7 +13,7 @@
 
 1. [RubyBursa Практическое занятие 10/08/2015](https://www.youtube.com/watch?v=GHGgy_FYF8g)
 
-1. [Вебинар Rails, Ajax, Assetspipeline,Scopes, Validations](https://www.youtube.com/watch?v=APis7AF6gAY)
+1. [Вебинар Rails Ajax, Assetspipeline,Scopes, Validations](https://www.youtube.com/watch?v=APis7AF6gAY)
 
 ***
 ### Гугл Доки
