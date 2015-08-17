@@ -15,6 +15,8 @@
 
 1. [Вебинар Rails Ajax, Assetspipeline,Scopes, Validations](https://www.youtube.com/watch?v=APis7AF6gAY)
 
+1. [RubyBursa Internationalization RegExp Практическое занятие 17/08/2015](https://www.youtube.com/watch?v=YxQwjSekEJE)
+
 ***
 ### Гугл Доки
 [RubyBursa Команды](https://docs.google.com/spreadsheets/d/1RRWUnghrBTypKeRAW6Xk3z-kGBpJuQHymR6tfHcl1lY/edit#gid=0)
