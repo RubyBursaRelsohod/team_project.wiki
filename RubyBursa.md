@@ -1,17 +1,19 @@
 ### Вебинары
-1. [Вебинар Rspec_git](https://www.youtube.com/watch?v=F4Ttw-dXQII)
+1. [Вебинар Rspec,Git](https://www.youtube.com/watch?v=F4Ttw-dXQII)
 
-1. [Вебинар Start_Rails](https://www.youtube.com/watch?v=qq7jJ1QxDVY)
+1. [Вебинар Start Rails](https://www.youtube.com/watch?v=qq7jJ1QxDVY)
 
 1. [RubyBursa Практическое занятие 27/07/2015](https://www.youtube.com/watch?v=NSOyTwGOS54)
 
-1. [Вебинар RubyBursa04_migrations](https://www.youtube.com/watch?v=IhuvNk-ozoo)
+1. [Вебинар Migrations](https://www.youtube.com/watch?v=IhuvNk-ozoo)
 
 1. [RubyBursa Практическое занятие 03/08/2015](https://www.youtube.com/watch?v=TbnqeXd0pDE)
 
-1. [Вебинар CRUD_ActiveRecord](https://www.youtube.com/watch?v=cmcwXMQnAAA)
+1. [Вебинар CRUD ActiveRecord](https://www.youtube.com/watch?v=cmcwXMQnAAA)
 
 1. [RubyBursa Практическое занятие 10/08/2015](https://www.youtube.com/watch?v=GHGgy_FYF8g)
+
+1. [Вебинар Rails, Ajax, Assetspipeline,Scopes, Validations](https://www.youtube.com/watch?v=APis7AF6gAY)
 
 ***
 ### Гугл Доки
