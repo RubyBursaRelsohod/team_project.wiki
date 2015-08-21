@@ -17,6 +17,8 @@
 
 1. [RubyBursa Internationalization RegExp Практическое занятие 17/08/2015](https://www.youtube.com/watch?v=YxQwjSekEJE)
 
+1. [Вебинар Action mailer, ActiveRecord, Callbacks](https://www.youtube.com/watch?v=L9of3lpQ3Wk)
+
 ***
 ### Гугл Доки
 [RubyBursa Команды](https://docs.google.com/spreadsheets/d/1RRWUnghrBTypKeRAW6Xk3z-kGBpJuQHymR6tfHcl1lY/edit#gid=0)
