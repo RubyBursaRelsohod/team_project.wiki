@@ -25,4 +25,7 @@
 
 [Advanced ROR-group](https://docs.google.com/spreadsheets/d/1AYULBS08dLbYULik7FTHq6X9zPeZp-KfubKpkdJGi-g/edit#gid=0)
 
+[Неразрешенные вопросы](https://docs.google.com/spreadsheets/d/1uNsdgdA5Ja6C5M8lDR24NgwWSzonDTgf8P9bcpU6sR8/edit?usp=sharing)
+
+[Обоснование оценок 5-7](https://docs.google.com/spreadsheets/d/1x1mUxiUIB8tFtp4o2BR_3EXI6Wjbn8NICN8T-1FEGtE/edit#gid=1573806910)
 ***
