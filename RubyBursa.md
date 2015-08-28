@@ -1,4 +1,6 @@
 ### Вебинары
+1. [19 Июня Rubybursa Bonus webinar #1 ](https://www.youtube.com/watch?v=3J4q9E2i438)
+
 1. [3 июля RubyBursa Metaprogramming & RubyGems](https://www.youtube.com/watch?v=et4CNQYqJP0&feature=youtu.be)
 
 1. [10 Июля RubyBursa Webinar #3](https://www.youtube.com/watch?v=R2s0J3H6T-o&feature=youtu.be)
