@@ -21,6 +21,8 @@
 
 1. [RubyBursa Практическое занятие 26/08/2015](http://youtu.be/SnB0U2aqj9A)
 
+1. [Вебинар Rails Routing](https://www.youtube.com/watch?v=gp28pucH2aM)
+
 ***
 ### Гугл Доки
 [RubyBursa Команды](https://docs.google.com/spreadsheets/d/1RRWUnghrBTypKeRAW6Xk3z-kGBpJuQHymR6tfHcl1lY/edit#gid=0)
