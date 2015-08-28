@@ -1,4 +1,6 @@
 ### Вебинары
+0. [3 июля 2015 RubyBursa Metaprogramming & RubyGems](https://www.youtube.com/watch?v=et4CNQYqJP0&feature=youtu.be)
+
 1. [Вебинар Rspec,Git](https://www.youtube.com/watch?v=F4Ttw-dXQII)
 
 1. [Вебинар Start Rails](https://www.youtube.com/watch?v=qq7jJ1QxDVY)
