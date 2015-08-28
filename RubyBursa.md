@@ -1,33 +1,33 @@
 ### Вебинары
-1. [19 Июня Rubybursa Bonus webinar #1 ](https://www.youtube.com/watch?v=3J4q9E2i438)
+1. [Rubybursa RVM bundler rake](https://www.youtube.com/watch?v=3J4q9E2i438)
 
-1. [3 июля RubyBursa Metaprogramming & RubyGems](https://www.youtube.com/watch?v=et4CNQYqJP0&feature=youtu.be)
+1. [RubyBursa Metaprogramming RubyGems](https://www.youtube.com/watch?v=et4CNQYqJP0&feature=youtu.be)
 
-1. [10 Июля RubyBursa Webinar #3](https://www.youtube.com/watch?v=R2s0J3H6T-o&feature=youtu.be)
+1. [RubyBursa CodeReview](https://www.youtube.com/watch?v=R2s0J3H6T-o&feature=youtu.be)
 
-1. [Вебинар Rspec,Git](https://www.youtube.com/watch?v=F4Ttw-dXQII)
+1. [RubyBursa Rspec Git](https://www.youtube.com/watch?v=F4Ttw-dXQII)
 
-1. [Вебинар Start Rails](https://www.youtube.com/watch?v=qq7jJ1QxDVY)
+1. [RubyBursa Start Rails](https://www.youtube.com/watch?v=qq7jJ1QxDVY)
 
-1. [RubyBursa Практическое занятие 27/07/2015](https://www.youtube.com/watch?v=NSOyTwGOS54)
+1. [RybuBursa HTML CSS DB](https://www.youtube.com/watch?v=NSOyTwGOS54)
 
-1. [Вебинар Migrations](https://www.youtube.com/watch?v=IhuvNk-ozoo)
+1. [RubyBursa Migrations](https://www.youtube.com/watch?v=IhuvNk-ozoo)
 
-1. [RubyBursa Практическое занятие 03/08/2015](https://www.youtube.com/watch?v=TbnqeXd0pDE)
+1. [RubyBursa TeamWork GIT Migrations](https://www.youtube.com/watch?v=TbnqeXd0pDE)
 
-1. [Вебинар CRUD ActiveRecord](https://www.youtube.com/watch?v=cmcwXMQnAAA)
+1. [RubyBursa CRUD ActiveRecord](https://www.youtube.com/watch?v=cmcwXMQnAAA)
 
-1. [RubyBursa Практическое занятие 10/08/2015](https://www.youtube.com/watch?v=GHGgy_FYF8g)
+1. [RubyBursa JoinSQL Ajax](https://www.youtube.com/watch?v=GHGgy_FYF8g)
 
-1. [Вебинар Rails Ajax, Assetspipeline,Scopes, Validations](https://www.youtube.com/watch?v=APis7AF6gAY)
+1. [RubyBursa Ajax Assetspipeline Scopes Validations](https://www.youtube.com/watch?v=APis7AF6gAY)
 
-1. [RubyBursa Internationalization RegExp Практическое занятие 17/08/2015](https://www.youtube.com/watch?v=YxQwjSekEJE)
+1. [RubyBursa Internationalization Regexp](https://www.youtube.com/watch?v=YxQwjSekEJE)
 
-1. [Вебинар Action mailer, ActiveRecord, Callbacks](https://www.youtube.com/watch?v=L9of3lpQ3Wk)
+1. [RubyBursa ActionMailer ActiveRecord Callbacks](https://www.youtube.com/watch?v=L9of3lpQ3Wk)
 
-1. [RubyBursa Практическое занятие 26/08/2015](http://youtu.be/SnB0U2aqj9A)
+1. [RubyBursa Capybara](http://youtu.be/SnB0U2aqj9A)
 
-1. [Вебинар Rails Routing](https://www.youtube.com/watch?v=gp28pucH2aM)
+1. [RubyBursa Routing](https://www.youtube.com/watch?v=gp28pucH2aM)
 
 ***
 ### Гугл Доки
