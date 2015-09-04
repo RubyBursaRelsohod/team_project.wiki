@@ -29,6 +29,8 @@
 
 1. [RubyBursa Routing](https://www.youtube.com/watch?v=gp28pucH2aM)
 
+1. [RubyBursa resque_rake_tasks](http://youtu.be/acaDnmAuuT4)
+
 ***
 ### Гугл Доки
 [RubyBursa Команды](https://docs.google.com/spreadsheets/d/1RRWUnghrBTypKeRAW6Xk3z-kGBpJuQHymR6tfHcl1lY/edit#gid=0)
