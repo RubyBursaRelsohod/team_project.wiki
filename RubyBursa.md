@@ -31,6 +31,8 @@
 
 1. [RubyBursa resque_rake_tasks](http://youtu.be/acaDnmAuuT4)
 
+1. [RubyBursa Final](https://www.youtube.com/watch?v=NPx_9RX1Rq4)
+
 ***
 ### Гугл Доки
 [RubyBursa Команды](https://docs.google.com/spreadsheets/d/1RRWUnghrBTypKeRAW6Xk3z-kGBpJuQHymR6tfHcl1lY/edit#gid=0)
